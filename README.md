@@ -52,6 +52,13 @@ course_practice/
 │       ├── module_02_deploying_puppet/
 │       ├── module_03_automation_in_the_cloud/
 │       └── module_04_managing_cloud_instances/
+├── course_6_automating_real_world_tasks/          # Course 6: Automating Real-World Tasks with Python
+│   ├── data/
+│   └── modules/
+│       ├── module_01_manipulating_images/
+│       ├── module_02_web_services/
+│       ├── module_03_automatic_emailing/
+│       └── module_04_final_project/
 ├── tests/                                         # Automated unit tests (pytest / unittest)
 │   ├── course_1/
 │   │   └── test_module_01.py
