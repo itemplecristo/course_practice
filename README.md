@@ -58,7 +58,7 @@ course_practice/
 │       ├── module_01_manipulating_images/
 │       ├── module_02_web_services/
 │       ├── module_03_automatic_emailing/
-│       └── module_04_final_project/
+│       └── module_04_ai_in_it_automation/
 ├── tests/                                         # Automated unit tests (pytest / unittest)
 │   ├── course_1/
 │   │   └── test_module_01.py

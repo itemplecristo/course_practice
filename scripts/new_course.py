@@ -184,8 +184,8 @@ SYLLABUS = {
             },
             {
                 "num": "04",
-                "slug": "final_project",
-                "title": "Automating a Complete Pipeline from Data to Report",
+                "slug": "ai_in_it_automation",
+                "title": "AI in IT Automation",
             },
         ],
     },
